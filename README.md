@@ -1,4 +1,4 @@
-# Agent Opportunity Tracker
+# Harsh's Job Tracker
 
 An open-source, self-hosted tracker for internships, jobs, programs, and research — that
 also ships as a Claude/Codex skill. Point your agent at it and it sweeps
@@ -88,8 +88,8 @@ you to set — the wizard can use it to create your tables automatically.
 ### 2. Clone and run setup
 
 ```bash
-git clone https://github.com/girmmy/agent-opportunity-tracker.git
-cd agent-opportunity-tracker
+git clone https://github.com/Harshagrawal526/job-tracker.git
+cd job-tracker
 npm install
 npm run setup
 ```
@@ -583,15 +583,12 @@ for genuinely unattended runs you'd want a server-side cron hitting an endpoint.
 
 ## Notes
 
-The login screen is the only surface reachable without the password, so it carries two
-things for whoever lands there: a **"made by gimmy"** credit, and a **GitHub icon in the
-bottom-right linking to this repo** — so anyone technical can read the source instead of
-wondering what they've been sent.
+The login screen is the only surface reachable without the password, so it identifies this
+project and links to its source repository.
 
-Those are the only hardcoded attribution in the project. Forking? Change or delete both
-blocks in `app/login/page.tsx`; they're marked with a comment.
+The login footer and source link are in `app/login/page.tsx`.
 
 `data/seed.json` is gitignored — it's where real application history would live. The repo
 ships `data/seed.example.json` with fictional rows so a fresh clone runs end to end.
 
-MIT licensed. Fork it, change it, make it yours.
+This project is distributed under the MIT License. See `LICENSE` for the copyright notice.
